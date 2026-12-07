@@ -29,7 +29,7 @@ pipeline {
       stage('Package') {
            steps {
                echo 'Preparing application package'
-               sh 'tar -czf application.tar.gz index.html README.md'
+               sh 'tar -czf application.tar.gz index.html README.md about.html'
            }
        }
    }
